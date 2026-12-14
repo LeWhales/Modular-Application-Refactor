@@ -1,3 +1,5 @@
+// this is the copy paste, please ignore this
+
 const list = document.querySelector("#tasks");
 const form = document.querySelector("#task-form");
 const input = document.querySelector("#task-input");
