@@ -1,4 +1,4 @@
-
+// this is the proper assignment
 let tasks = loadTasks();
 
 import { render } from "./modular render"
