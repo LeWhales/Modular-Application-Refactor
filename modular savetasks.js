@@ -1,4 +1,4 @@
-function loadTasks() {
+export function loadTasks() {
     try {
         const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? "[]");
 
